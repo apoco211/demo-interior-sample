@@ -111,7 +111,7 @@ p{margin:0}
 .hero{position:relative; min-height:min(84vh,760px); display:flex; align-items:flex-end; overflow:hidden}
 .hero-img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 58%}
 .hero picture{position:absolute; inset:0; display:block}
-.hero picture img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero picture img{width:100%;height:100%;object-fit:cover;object-position:center;filter:brightness(.84) saturate(1.03)}
 @media (max-width:760px){.hero picture img{object-position:center bottom}}
 .hero::after{
   content:""; position:absolute; inset:0;
@@ -460,8 +460,8 @@ textarea.field{min-height:88px; resize:vertical; line-height:1.65}
   <section class="view active" id="view-home">
     <div class="hero">
       <picture>
-        <source media="( max-width:760px)" srcset="assets/img/hero-m.jpg">
-        <img class="hero-img" src="assets/img/hero.jpg" alt="우드톤과 자연광이 어우러진 거실" fetchpriority="high">
+        <source media="(max-width:760px)" srcset="assets/img/hero-m.jpg?v=2">
+        <img class="hero-img" src="assets/img/hero.jpg?v=2" alt="우드톤과 자연광이 어우러진 거실" fetchpriority="high">
       </picture>
       <div class="hero-in">
         <div class="eyebrow">Modern &amp; Natural Interior</div>
